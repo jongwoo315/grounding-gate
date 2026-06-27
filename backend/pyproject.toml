@@ -1,0 +1,27 @@
+[project]
+name = "grounding-gate-backend"
+version = "0.1.0"
+description = "FastAPI backend for a RAG retrieval and grounding debugger"
+readme = "README.md"
+authors = [
+    { name = "Jong-woo Kim", email = "jongwoo315@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.138.1",
+    "httpx>=0.28.1",
+    "pydantic-settings>=2.14.2",
+    "uvicorn[standard]>=0.49.0",
+]
+
+[project.scripts]
+grounding-gate-backend = "grounding_gate_backend:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
